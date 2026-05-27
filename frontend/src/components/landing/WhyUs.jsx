@@ -57,13 +57,6 @@ const features = [
       "Track appointment approvals, doctor availability, emergency responses, bed confirmation, and consultation progress.",
     icon: FiRadio,
   },
-  {
-    title: "AI Recommendations",
-    desc: "Personalized specialist matching.",
-    hoverDesc:
-      "AI analyzes symptoms, medical history, urgency, and specialist availability to suggest suitable care.",
-    icon: FaBrain,
-  },
 ];
 
 const WhyUs = () => {

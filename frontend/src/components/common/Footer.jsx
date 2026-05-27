@@ -16,10 +16,10 @@ const footerLinks = {
     { label: "Reports", path: "/reports" },
   ],
   Company: [
-    { label: "About", path: "/#about" },
+    { label: "About", path: "/about" },
     { label: "Careers", path: "/careers" },
     { label: "Press", path: "/press" },
-    { label: "Contact", path: "/#contact" },
+    { label: "Contact", path: "/contact" },
   ],
   Legal: [
     { label: "Privacy", path: "/privacy" },

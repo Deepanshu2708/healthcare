@@ -15,16 +15,10 @@ import {
 
 const services = [
   {
-    title: "Doctor Appointments",
-    description: "Real-time scheduling with verified specialists.",
-    icon: FaUserDoctor,
-    color: "from-blue-500 to-cyan-400",
-  },
-  {
-    title: "Hospital Bed Booking",
-    description: "Live bed availability across partner hospitals.",
-    icon: FaBedPulse,
-    color: "from-emerald-500 to-teal-400",
+    title: "Emergency QR Profile",
+    description: "Instant patient details for emergency care.",
+    icon: FaQrcode,
+    color: "from-fuchsia-500 to-purple-400",
   },
   {
     title: "Emergency SOS",
@@ -33,10 +27,10 @@ const services = [
     color: "from-red-500 to-orange-400",
   },
   {
-    title: "Nearby Hospitals",
-    description: "Geo-aware discovery with routing and ETA.",
-    icon: FaHospital,
-    color: "from-purple-500 to-pink-400",
+    title: "Doctor Appointments",
+    description: "Real-time scheduling with verified specialists.",
+    icon: FaUserDoctor,
+    color: "from-blue-500 to-cyan-400",
   },
   {
     title: "Specialist Discovery",
@@ -45,16 +39,16 @@ const services = [
     color: "from-indigo-500 to-blue-400",
   },
   {
+    title: "Nearby Hospitals",
+    description: "Geo-aware discovery with routing and ETA.",
+    icon: FaHospital,
+    color: "from-purple-500 to-pink-400",
+  },
+  {
     title: "Medical Reports",
     description: "Secure vault for labs, scans and prescriptions.",
     icon: FaFileMedical,
     color: "from-amber-500 to-yellow-400",
-  },
-  {
-    title: "Teleconsultation",
-    description: "Video consultations with trusted doctors.",
-    icon: FaVideo,
-    color: "from-violet-500 to-purple-400",
   },
   {
     title: "Health Alerts",
@@ -67,12 +61,6 @@ const services = [
     description: "Digital prescriptions synced safely.",
     icon: FaPrescriptionBottleMedical,
     color: "from-sky-500 to-blue-400",
-  },
-  {
-    title: "Emergency QR Profile",
-    description: "Instant patient details for emergency care.",
-    icon: FaQrcode,
-    color: "from-fuchsia-500 to-purple-400",
   },
 ];
 
@@ -109,8 +97,8 @@ const HealthcareServices = () => {
   }, []);
 
   return (
-      <section
-          id="services"
+    <section
+      id="services"
       ref={sectionRef}
       className="relative min-h-screen overflow-hidden bg-gradient-to-br from-slate-50 via-white to-blue-50 px-4 py-14 sm:px-6 md:py-20 lg:px-8"
     >
