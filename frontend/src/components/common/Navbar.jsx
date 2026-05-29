@@ -8,9 +8,9 @@ const Navbar = () => {
   const navLinks = [
     { name: "Home", path: "/" },
     { name: "Services", path: "/#services" },
-    { name: "Doctors", path: "/#doctors" },
-    { name: "Hospitals", path: "/#hospitals" },
-    { name: "Emergency", path: "/#emergency" },
+    { name: "Doctors", path: "/doctors" },
+    { name: "Hospitals", path: "/hospitals" },
+    { name: "Emergency SOS", path: "/emergency-sos" },
     { name: "About", path: "/about" },
     { name: "Contact", path: "/contact" },
   ];
@@ -30,15 +30,25 @@ const Navbar = () => {
         </Link>
 
         <div className="hidden items-center gap-8 lg:flex">
-          {navLinks.map((link) => (
-            <a
-              key={link.name}
-              href={link.path}
-              className="text-sm font-medium text-slate-700 transition hover:text-blue-600 "
-            >
-              {link.name}
-            </a>
-          ))}
+          {navLinks.map((link) =>
+            link.path.startsWith("/#") ? (
+              <a
+                key={link.name}
+                href={link.path}
+                className="text-sm font-medium text-slate-700 transition hover:text-blue-600"
+              >
+                {link.name}
+              </a>
+            ) : (
+              <Link
+                key={link.name}
+                to={link.path}
+                className="text-sm font-medium text-slate-700 transition hover:text-blue-600"
+              >
+                {link.name}
+              </Link>
+            ),
+          )}
         </div>
 
         <div className="hidden items-center gap-3 lg:flex">
@@ -74,16 +84,27 @@ const Navbar = () => {
       {open && (
         <div className="border-t border-slate-100 bg-white px-5 py-5 lg:hidden">
           <div className="flex flex-col gap-4">
-            {navLinks.map((link) => (
-              <a
-                key={link.name}
-                href={link.path}
-                onClick={() => setOpen(false)}
-                className="text-sm font-medium text-slate-700"
-              >
-                {link.name}
-              </a>
-            ))}
+            {navLinks.map((link) =>
+              link.path.startsWith("/#") ? (
+                <a
+                  key={link.name}
+                  href={link.path}
+                  onClick={() => setOpen(false)}
+                  className="text-sm font-medium text-slate-700"
+                >
+                  {link.name}
+                </a>
+              ) : (
+                <Link
+                  key={link.name}
+                  to={link.path}
+                  onClick={() => setOpen(false)}
+                  className="text-sm font-medium text-slate-700"
+                >
+                  {link.name}
+                </Link>
+              ),
+            )}
 
             <select className="rounded-xl border border-slate-200 px-3 py-2 text-sm">
               <option>English</option>
